@@ -6,6 +6,7 @@
 
 | 路径 | 说明 |
 | --- | --- |
+| [`MiniDownload`](MiniDownload/README.md) | 极简 Windows 下载器，支持磁力链接、种子和 HTTP/HTTPS，可将任务交给迅雷使用会员加速 |
 | [`Manga`](Manga/README.md) | 漫画自动整理入库：补 ComicInfo、改名归档、格式转换、判重与 Komga 同步 |
 | [`userscripts/eh-torrent-downloader`](userscripts/eh-torrent-downloader) | EH / EX 种子择优下载、原档下载、批量与去重；nhentai 导出中文 ComicInfo.xml |
 | [`userscripts/universal-math-latex-copier`](userscripts/universal-math-latex-copier) | 双击网页公式复制 LaTeX，支持 KaTeX、MathJax、MathML 等 |
